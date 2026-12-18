@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build files
+build/
+cmake-build-*/
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+
